@@ -231,6 +231,17 @@ a:hover:not(.callout) {
   color: var(--a-ul-color);
 }
 
+a.quiet-link,
+a.quiet-link:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.quiet-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
 .roundel > a,
 .roundel > a:hover {
   user-select: none;
